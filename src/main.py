@@ -9,7 +9,7 @@ def main():
     clock = pygame.time.Clock()
     running = True
 
-    maze_matrix = create_maze_matrix(10, 10)
+    maze_matrix = create_maze_matrix(61, 35)
 
     while running:
         for event in pygame.event.get():

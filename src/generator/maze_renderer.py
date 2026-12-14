@@ -6,7 +6,8 @@ CELL_COLORS = {
     0: "black",
     1: "white",
     2: "green",
-    3: "blue"
+    3: "red",
+    4: "black"
 }
 
 
